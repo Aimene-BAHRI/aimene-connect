@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --surface: rgba(255, 255, 255, 0.66);
+  --surface-strong: rgba(255, 255, 255, 0.84);
+  --text: #11284c;
+  --muted: rgba(17, 40, 76, 0.7);
+  --line: rgba(17, 40, 76, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(247, 167, 19, 0.18), transparent 26%),
+    radial-gradient(circle at top right, rgba(135, 171, 204, 0.25), transparent 30%),
+    linear-gradient(180deg, #f4efe4 0%, #eef4f9 48%, #fbfdff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 80px rgba(17, 40, 76, 0.12);
+}
+
+.gold-ring {
+  box-shadow: 0 0 0 1px rgba(247, 167, 19, 0.18), 0 18px 50px rgba(177, 148, 69, 0.12);
+}
